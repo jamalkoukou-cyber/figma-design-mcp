@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "figma-design": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["--directory", "/ABSOLUTE/PATH/TO/figma-design-mcp", "run", "figma-design-mcp"],
+      "env": {
+        "FIGMA_OUT": "figma-out"
+      }
+    }
+  }
+}

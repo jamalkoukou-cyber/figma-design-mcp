@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Browser profile: holds the Figma login. Never commit this.
+figma-profile/
+profile/
+
+# What the server writes: reference images, trees, specs, icons.
+figma-out/
+out/
+
+# Local MCP client config, if you keep one here
+.mcp.json
+
+.DS_Store

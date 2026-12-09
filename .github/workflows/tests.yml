@@ -1,0 +1,17 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv
+      # The semantics tests are pure data in / data out: no browser, no Figma
+      # account, so CI never needs a login.
+      - run: uv pip install -e . pytest
+      - run: uv run pytest -q
